@@ -76,8 +76,13 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT:
+<<<<<<< HEAD
 
 ![alt text](image.png)
+=======
+<img width="1920" height="1080" alt="smiley" src="https://github.com/user-attachments/assets/88948d29-98ea-426d-b0b7-c96ece2b040f" />
+
+>>>>>>> 850b7381012e201b5246bd3c15020b24c466d8e7
 
 
 
