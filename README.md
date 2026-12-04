@@ -67,7 +67,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
     // Mouth
     ctx.beginPath();
     ctx.arc(150, 160, 55, 0, Math.PI);
-    ctx.stroke();
+    ctx.stroke();ss
   </script>
 </body>
 </html>
@@ -77,7 +77,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT:
 
-![Smiley Output](JS-Drawing-App/smiley.png)
+![alt text](image.png)
 
 
 
