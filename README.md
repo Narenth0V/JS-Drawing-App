@@ -74,8 +74,10 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ```
 
+
 ## OUTPUT:
-![alt text](<../Screenshot 2026-12-04 231632.png>)
+
+![Smiley Output](JS-Drawing-App/smiley.png)
 
 
 
