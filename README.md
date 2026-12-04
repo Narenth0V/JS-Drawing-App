@@ -75,7 +75,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 ```
 
 ## OUTPUT:
-![alt text](<../Screenshot 2026-12-04 231632.png>)
+<img width="1920" height="1080" alt="smiley" src="https://github.com/user-attachments/assets/88948d29-98ea-426d-b0b7-c96ece2b040f" />
+
 
 
 
